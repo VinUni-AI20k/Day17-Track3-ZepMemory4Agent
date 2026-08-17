@@ -1,0 +1,63 @@
+{
+    "implementation":  "student",
+    "kind":  "practice-episodic",
+    "summary":  {
+                    "cases":  2,
+                    "passed":  2,
+                    "memory_hit_rate":  1,
+                    "avg_latency_ms":  297.4,
+                    "avg_token_reduction":  0,
+                    "perfect":  true,
+                    "golden_points":  0
+                },
+    "results":  [
+                    {
+                        "id":  "E04",
+                        "layer":  "episodic",
+                        "query":  "Lan truoc Minh fix async HTTP timeout bang cach nao?",
+                        "passed":  true,
+                        "missing":  [
+
+                                    ],
+                        "forbidden_found":  [
+
+                                            ],
+                        "latency_ms":  354.3,
+                        "retrieved_tokens":  233,
+                        "full_source_tokens":  221,
+                        "token_reduction":  0.0,
+                        "short_term_stats":  {
+
+                                             },
+                        "budget_breakdown":  {
+
+                                             },
+                        "error":  "",
+                        "retrieved":  "EPISODE: Ten du an ca nhan cua toi la ORCHID-27. Toi thich Python va khong thich Java. Khi giai thich code, hay dung vi du ngan.\nEPISODE: Toi dang hoc async/await va hay nham coroutine voi Task. Neu sau nay gap chu de nay, hay giai thich bang timeline.\nEPISODE: TODO: hoan thanh benchmark report truoc thu Sau luc 16:00. Day la open loop LAB-REPORT-1600.\nEPISODE: Hom nay toi debug async HTTP. Toi da thu tang timeout len 60s nhung van fail.\nEPISODE: Cach hieu qua la reuse aiohttp ClientSession va dat concurrency=20. Reflection: loi chinh la connection churn, khong phai timeout threshold. Ma su co ASYNC-FIX-20.\nEPISODE: Da ghi nhan trajectory: increase timeout khong hieu qua; ClientSession + concurrency=20 giai quyet connection churn.\nEPISODE: Cap nhat moi: voi du an cong ty BLUEBIRD-42, backend bat buoc dung TypeScript voi NestJS; khong dung Python cho backend du an nay. Preference Python van dung cho demo ca nhan ORCHI"
+                    },
+                    {
+                        "id":  "E05",
+                        "layer":  "episodic",
+                        "query":  "Reflection cua su co async la gi, tang timeout co phai root fix khong?",
+                        "passed":  true,
+                        "missing":  [
+
+                                    ],
+                        "forbidden_found":  [
+
+                                            ],
+                        "latency_ms":  240.4,
+                        "retrieved_tokens":  252,
+                        "full_source_tokens":  221,
+                        "token_reduction":  0.0,
+                        "short_term_stats":  {
+
+                                             },
+                        "budget_breakdown":  {
+
+                                             },
+                        "error":  "",
+                        "retrieved":  "EPISODE: Ten du an ca nhan cua toi la ORCHID-27. Toi thich Python va khong thich Java. Khi giai thich code, hay dung vi du ngan.\nEPISODE: Toi dang hoc async/await va hay nham coroutine voi Task. Neu sau nay gap chu de nay, hay giai thich bang timeline.\nEPISODE: TODO: hoan thanh benchmark report truoc thu Sau luc 16:00. Day la open loop LAB-REPORT-1600.\nEPISODE: Hom nay toi debug async HTTP. Toi da thu tang timeout len 60s nhung van fail.\nEPISODE: Hay kiem tra connection pool, lifecycle cua client va concurrency.\nEPISODE: Cach hieu qua la reuse aiohttp ClientSession va dat concurrency=20. Reflection: loi chinh la connection churn, khong phai timeout threshold. Ma su co ASYNC-FIX-20.\nEPISODE: Da ghi nhan trajectory: increase timeout khong hieu qua; ClientSession + concurrency=20 giai quyet connection churn.\nEPISODE: Cap nhat moi: voi du an cong ty BLUEBIRD-42, backend bat buoc dung TypeScript voi NestJS; khong dung Python cho backend du an nay. Preference Python van dung cho demo ca nhan ORCHI"
+                    }
+                ]
+}
